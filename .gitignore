@@ -1,0 +1,50 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build/distribution artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project runtime/generated artifacts
+outputs/
+videos/
+tests/.tmp/
+
+# Local experimental/archive folders
+_archive/
+
+# Local model weights
+*.pt
+*.pth
+*.onnx
+
+# Logs
+*.log
+configs
+graphify-out
+AGENTS.md
